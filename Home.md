@@ -6,6 +6,7 @@ So far the features cover:
 
 TODO: 
 - pause (interrupt) pomodoro
+- long breaks (20 mins?)
 
 http://en.wikipedia.org/wiki/Pomodoro_Technique
 
